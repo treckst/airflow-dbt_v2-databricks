@@ -1,0 +1,11 @@
+[project]
+name = "airflow-dbt-databricks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "apache-airflow-providers-databricks==7.27.0",
+    "astronomer-cosmos==1.16.1",
+    "pydantic>=2.14.4",
+]
